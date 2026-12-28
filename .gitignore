@@ -39,3 +39,16 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local AI agent instructions and workspace
+AGENT.md
+AGENTS.md
+agent.md
+agents.md
+CLAUDE.md
+claude.md
+/.pi/
+
+# local prompt documents and Office temporary files
+/prompt.docx
+~$*.docx

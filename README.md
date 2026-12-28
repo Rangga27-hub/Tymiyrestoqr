@@ -1,3 +1,21 @@
+# Tymiy
+
+Tymiy adalah aplikasi QR ordering untuk bisnis restoran.
+
+## Coba aplikasi
+
+Buka **[Tymiy Demo](https://tymiyrestoqr.vercel.app/)** dan gunakan salah satu akun berikut:
+
+| Peran | Email | Password |
+| --- | --- | --- |
+| Owner bisnis | `jambu@gmail.com` | `27Juni2006` |
+| Kasir | `jiraya@gmail.com` | `27Juni2006` |
+| Admin (developer view) | `admin@tymiy.com` | `Lucious_Dream_30` |
+
+> Akun di atas adalah akun demo untuk pengujian dengan data dummy, bukan akun produksi. Jangan masukkan data pribadi atau informasi sensitif saat mencoba aplikasi.
+
+---
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
